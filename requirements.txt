@@ -1,0 +1,27 @@
+# 基础数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# 行情数据获取
+akshare>=1.10.0  # 免费行情（石油/黄金/猪肉/大盘数据）
+tushare>=1.2.89  # 备用行情源
+yfinance>=0.2.31  # 海外大宗商品数据（石油）
+
+# 量化回测
+backtrader>=1.9.78.123  # 策略回测+可视化
+vnpy>=2.7.0  # 国内量化实盘（可选）
+
+# 可视化
+matplotlib>=3.7.0
+plotly>=5.15.0
+seaborn>=0.12.0
+
+# Jupyter增强
+ipywidgets>=8.0.0  # Jupyter交互组件
+jupyterlab>=4.0.0
+
+# 其他工具
+requests>=2.31.0  # 接口请求
+python-dotenv>=1.0.0  # 环境变量管理
+pytz>=2023.3  # 时区处理
